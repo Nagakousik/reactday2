@@ -1,8 +1,10 @@
-export default function Header(){
+export default function Header(props){
     return(
         <>
           <div class="box">
-              This is the header of the page.There we get the main theme of the app.
+              <h1 class="head">
+                Welcome {props.name} your age is {props.age} and your are from {props.address}.
+              </h1>
           </div>
         </>
     )
